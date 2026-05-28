@@ -1,0 +1,53 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply bg-background text-primary font-sans;
+    -webkit-tap-highlight-color: transparent;
+  }
+}
+
+@layer components {
+  .pebble-card {
+    @apply bg-white rounded-pebble shadow-pebble border border-soft-gray p-6 transition-all duration-300;
+  }
+  
+  .pebble-input {
+    @apply bg-soft-gray bg-opacity-30 border-none rounded-full px-6 py-3 focus:ring-2 focus:ring-accent outline-none transition-all;
+  }
+  
+  .pebble-button {
+    @apply rounded-full px-8 py-3 font-semibold transition-all duration-300 active:scale-95 flex items-center justify-center gap-2;
+  }
+  
+  .btn-primary {
+    @apply pebble-button bg-primary text-white hover:bg-opacity-90 shadow-lg;
+  }
+  
+  .btn-accent {
+    @apply pebble-button bg-accent text-white hover:bg-opacity-90 shadow-lg;
+  }
+  
+  .btn-secondary {
+    @apply pebble-button bg-secondary text-white hover:bg-opacity-90 shadow-lg;
+  }
+  
+  .glass-nav {
+    @apply bg-white bg-opacity-80 backdrop-blur-md border-b border-soft-gray sticky top-0 z-50;
+  }
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  @apply bg-background;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-soft-gray rounded-full hover:bg-opacity-80;
+}
